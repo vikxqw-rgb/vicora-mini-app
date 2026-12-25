@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff4e8">
+<title>VICORA</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{--cream:#fff4e8;--ink:#171717;--purple:#b78be9;--orange:#ff923f;--yellow:#ffc64c;--green:#b7d88e;--pink:#f3a5bd;--muted:#75695e}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Arial Rounded MT Bold","Trebuchet MS",system-ui,sans-serif}
+.page{max-width:760px;margin:auto;padding:16px 18px 30px}
+header{text-align:center;padding:12px 0 25px}
+.logo{margin:auto;width:150px;height:150px;border:5px solid var(--ink);border-radius:50%;display:grid;place-items:center;position:relative;background:#fff9f1;box-shadow:0 6px 0 #e7d8c9;overflow:hidden}
+.logo strong{font-size:29px;letter-spacing:-1.5px;z-index:2}.star{position:absolute;right:17px;top:15px;font-size:35px;color:var(--purple)}.smile{position:absolute;bottom:15px;font-size:36px}.wave{position:absolute;left:-8px;bottom:-24px;width:78px;height:53px;background:var(--orange);border-radius:50%}
+.tagline{font-size:10px;font-weight:900;letter-spacing:.18em;margin-top:18px;color:#62584f}
+.hero{text-align:center;padding:0 4px 24px}.hero h1{font-size:clamp(28px,7vw,39px);line-height:1.04;margin:8px 0;font-weight:1000}.hero p{font-size:12px;line-height:1.6;color:var(--muted);max-width:390px;margin:auto}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:5px 2px 13px}.section-head h2{font-size:19px;margin:0}.section-head span{font-size:9px;letter-spacing:.13em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 12px}
+.tile{border:0;background:transparent;padding:0;text-align:center;min-width:0}
+.circle{width:100%;aspect-ratio:1;border-radius:50%;background:#fffaf3;border:1px solid #f0e5d8;box-shadow:0 5px 0 #eadccd,0 10px 18px #d8c6b455;display:grid;place-items:center;position:relative}
+.art{font-size:clamp(55px,13vw,84px);line-height:1;filter:drop-shadow(0 6px 2px #00000012)}
+.purple{color:var(--purple)}.yellow{color:var(--yellow)}.green{color:var(--green)}.pink{color:var(--pink)}.orange{color:var(--orange)}
+.spark{position:absolute;top:16%;right:18%;font-size:23px}
+.tile-name{font-size:13px;font-weight:1000;margin-top:10px}.tile-sub{font-size:10px;color:var(--muted);margin-top:3px}
+.banner{margin-top:24px;padding:20px;border-radius:25px;background:#d9b8f5;display:flex;align-items:center;gap:12px;box-shadow:0 5px 0 #caa6e9}
+.banner h3{font-size:18px;line-height:1.12;margin:0 0 7px}.banner p{font-size:10px;margin:0;color:#51415f;line-height:1.5}.printer{font-size:55px;flex-shrink:0}
+.banner button,.contact{border:0;border-radius:30px;background:var(--ink);color:white;padding:11px 15px;font-size:10px;font-weight:900;white-space:nowrap;margin-top:12px}
+.notice{display:none;margin-top:16px;padding:18px;background:#fffaf3;border-radius:18px;text-align:center}.notice.show{display:block}.notice h3{margin:0 0 6px}.notice p{font-size:12px;color:var(--muted);line-height:1.5}
+footer{display:flex;justify-content:space-between;margin-top:26px;padding-top:14px;border-top:1px solid #eadccd;font-size:9px;font-weight:900;letter-spacing:.12em;color:#82766b}
+@media(min-width:560px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.logo{width:170px;height:170px}}
+</style>
+</head>
+<body><main class="page">
+<header><div class="logo"><span class="wave"></span><span class="star">★</span><strong>VICORA</strong><span class="smile">⌣</span></div><div class="tagline">3D · ДИЗАЙН · ИДЕИ</div></header>
+<section class="hero"><h1>Форма. Идея.<br>Материал.</h1><p>Авторские предметы, созданные с любовью ♡</p></section>
+<div class="section-head"><h2>Разделы VICORA</h2><span>ВЫБИРАЙ И ВДОХНОВЛЯЙСЯ</span></div>
+<section class="grid" id="grid">
+<button class="tile" data-title="Для дома" data-copy="Декор, вазы, подставки и уютные детали для дома."><span class="circle"><span class="art purple">⌂</span><b class="spark">〃</b></span><div class="tile-name">Для дома</div></button>
+<button class="tile" data-title="Организация" data-copy="Органайзеры, держатели и полезные вещи для порядка."><span class="circle"><span class="art purple">▤</span></span><div class="tile-name">Организация</div></button>
+<button class="tile" data-title="Аксессуары" data-copy="Небольшие аксессуары, украшения и брелоки."><span class="circle"><span class="art yellow">★</span><b class="spark">✧</b></span><div class="tile-name">Аксессуары</div></button>
+<button class="tile" data-title="Гаджеты" data-copy="Подставки, держатели и полезные дополнения к устройствам."><span class="circle"><span class="art green">▰</span></span><div class="tile-name">Гаджеты</div></button>
+<button class="tile" data-title="Декор" data-copy="Яркие предметы, которые добавляют характер пространству."><span class="circle"><span class="art pink">❀</span></span><div class="tile-name">Декор</div></button>
+<button class="tile" data-title="Подарки" data-copy="Милые идеи для подарков и особенных поводов."><span class="circle"><span class="art purple">▣</span></span><div class="tile-name">Подарки</div></button>
+<button class="tile" data-title="Наборы" data-copy="Подборки из нескольких изделий VICORA — готовые комплекты и тематические наборы."><span class="circle"><span class="art purple">▢</span><b class="spark">✦</b></span><div class="tile-name">Наборы</div></button>
+<button class="tile" data-title="Индивидуальный заказ" data-copy="Есть своя идея? Напишите менеджеру — обсудим возможность изготовления."><span class="circle"><span class="art pink">♥</span></span><div class="tile-name">Индивидуальный заказ</div></button>
+</section>
+<section class="banner"><div><h3>Уникальные изделия<br>на 3D-принтере</h3><p>Быстро. Качественно. С любовью ♡</p><button id="bannerBtn">Узнать больше →</button></div><div class="printer">🖨️</div></section>
+<section class="notice" id="notice"><h3 id="noticeTitle"></h3><p id="noticeCopy"></p><button class="contact" id="contact">Написать VICORA</button></section>
+<footer><span>© VICORA</span><span>MADE TO MAKE YOU SMILE</span></footer>
+</main>
+<script>
+const MANAGER_USERNAME="vicoraxwq";
+function contact(){location.href="https://t.me/"+MANAGER_USERNAME}
+document.querySelectorAll(".tile").forEach(tile=>tile.addEventListener("click",()=>{
+ document.getElementById("noticeTitle").textContent=tile.dataset.title;
+ document.getElementById("noticeCopy").textContent=tile.dataset.copy;
+ document.getElementById("notice").classList.add("show");
+ document.getElementById("notice").scrollIntoView({behavior:"smooth",block:"nearest"});
+}));
+document.getElementById("contact").onclick=contact;
+document.getElementById("bannerBtn").onclick=contact;
+if(window.Telegram?.WebApp){Telegram.WebApp.ready();Telegram.WebApp.expand();Telegram.WebApp.setHeaderColor("#fff4e8");Telegram.WebApp.setBackgroundColor("#fff4e8");}
+</script></body></html>
